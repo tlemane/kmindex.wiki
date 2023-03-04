@@ -1,5 +1,3 @@
-# kmindex
-
 [![License](http://img.shields.io/:license-affero-blue.svg)](http://www.gnu.org/licenses/agpl-3.0.en.html)
 [![kmindex](https://github.com/tlemane/kmindex/workflows/kmindex/badge.svg)](https://github.com/tlemane/kmindex/actions/workflows/kmindex.yml)
 [![release](https://img.shields.io/github/v/release/tlemane/kmindex)](https://github.com/tlemane/kmindex/releases)

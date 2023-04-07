@@ -8,6 +8,8 @@
 
 Given a dataset $D = \\{S_1, ..., S_n\\}$, it allows to compute the percentage of shared k-mers between a query $Q$ and each $S \in D$. It supports multiple datasets and allows searching for each sub-index $D_i \in G = \\{D_1,...,D_2\\}$. Queries benefit from the [findere](https://github.com/lrobidou/findere) algorithm. In a few words, *findere* allows to reduce the false positive rate at query time by querying $(s+z)$-mers instead of $s$-mers, which are the indexed words, usually called $k$-mers.
 
+**Full documentation** is available at https://tlemane.github.io/kmindex
+
 ## Contact
 
 Teo Lemane: teo[dot]lemane[at]proton[dot]me
